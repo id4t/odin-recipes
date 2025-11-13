@@ -1,0 +1,1 @@
+Hey, Im idat here to learn code while people using AI to code. I hope i didnt regret this
